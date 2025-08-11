@@ -1,0 +1,4 @@
+2025-08-11 17:05:08,975 INFO Initialized BasicBot with testnet=True
+2025-08-11 17:05:09,508 ERROR Binance API Exception: APIError(code=None): None
+2025-08-11 17:13:06,960 INFO Initialized BasicBot with testnet=True
+2025-08-11 17:13:07,191 ERROR Binance API Exception: APIError(code=None): None
